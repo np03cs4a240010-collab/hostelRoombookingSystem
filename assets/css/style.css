@@ -1,0 +1,332 @@
+/* ===== RESET ===== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Segoe UI", Arial, sans-serif;
+}
+
+/* ===== BODY ===== */
+body {
+    background: linear-gradient(120deg, #e8f5f1, #ffffff);
+    color: #333;
+}
+
+/* ===== CONTAINER ===== */
+.container {
+    width: 90%;
+    max-width: 1100px;
+    margin: 30px auto;
+}
+
+/* ===== HEADER ===== */
+h1, h2 {
+    text-align: center;
+    margin-bottom: 20px;
+    color: #004d40;
+}
+.page-title {
+    color: #ffffff;
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+
+/* ===== NAVBAR ===== */
+.navbar {
+    background: #004d40;
+    padding: 12px;
+    border-radius: 6px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    color: white;
+}
+
+.navbar a {
+    color: white;
+    margin-left: 15px;
+    text-decoration: none;
+    font-weight: 500;
+}
+
+.navbar a:hover {
+    text-decoration: underline;
+}
+
+/* ===== CARDS (LOGIN / REGISTER) ===== */
+.card {
+    background: white;
+    padding: 25px;
+    max-width: 400px;
+    margin: 40px auto;
+    border-radius: 8px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+}
+
+/* ===== FORMS ===== */
+form input,
+form select {
+    width: 100%;
+    padding: 10px;
+    margin: 10px 0;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+}
+
+form input:focus {
+    outline: none;
+    border-color: #00796b;
+}
+
+/* ===== BUTTONS ===== */
+button,
+.btn {
+    background: #00796b;
+    color: white;
+    padding: 10px 16px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    transition: background 0.3s;
+}
+
+button:hover,
+.btn:hover {
+    background: #004d40;
+}
+
+/* ===== SEARCH BAR ===== */
+.search-bar {
+    display: flex;
+    gap: 10px;
+    margin: 20px 0;
+}
+
+.search-bar input {
+    flex: 1;
+}
+
+.search-bar button {
+    padding: 10px 20px;
+}
+
+/* ===== TABLE ===== */
+.room-table {
+    width: 100%;
+    border-collapse: collapse;
+    background: white;
+    margin-top: 20px;
+    border-radius: 6px;
+    overflow: hidden;
+}
+
+.room-table th {
+    background: #00796b;
+    color: white;
+    padding: 12px;
+}
+
+.room-table td {
+    padding: 12px;
+    text-align: center;
+    border-bottom: 1px solid #eee;
+}
+
+.room-table tr:hover {
+    background: #f1f8f6;
+}
+
+/* ===== STATUS ===== */
+.status-available {
+    color: green;
+    font-weight: bold;
+}
+
+.status-booked {
+    color: red;
+    font-weight: bold;
+}
+
+/* ===== FOOTER ===== */
+footer {
+    text-align: center;
+    margin-top: 40px;
+    padding: 15px;
+    color: #555;
+    font-size: 14px;
+}
+
+/* ===== SUCCESS / ERROR ===== */
+.success {
+    color: green;
+    text-align: center;
+    margin-top: 15px;
+}
+
+.error {
+    color: red;
+    text-align: center;
+    margin-bottom: 10px;
+}
+
+/* Page background */
+body {
+    font-family: 'Segoe UI', Tahoma, sans-serif;
+    background: #f2f4f7;
+}
+
+/* Form container */
+.form-container {
+    width: 380px;
+    margin: 80px auto;
+    background: #ffffff;
+    padding: 25px;
+    border-radius: 10px;
+    box-shadow: 0 6px 18px rgba(0, 0, 0, 0.1);
+}
+
+/* Heading */
+.form-container h2 {
+    text-align: center;
+    margin-bottom: 25px;
+    color: #333;
+}
+
+/* Form inputs */
+.room-form input {
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 15px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-size: 14px;
+}
+
+/* Button */
+.room-form button {
+    width: 100%;
+    padding: 12px;
+    background: #007bff;
+    border: none;
+    color: #fff;
+    font-size: 16px;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+.room-form button:hover {
+    background: #0056b3;
+}
+/* Form container */
+.form-container {
+    width: 380px;
+    margin: 80px auto;
+    background: #ffffff;
+    padding: 25px;
+    border-radius: 10px;
+    box-shadow: 0 6px 18px rgba(0, 0, 0, 0.1);
+}
+
+/* Heading */
+.form-container h2 {
+    text-align: center;
+    margin-bottom: 25px;
+    color: #333;
+}
+
+/* Form inputs */
+.room-form input {
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 15px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-size: 14px;
+}
+
+/* Button */
+.room-form button {
+    width: 100%;
+    padding: 12px;
+    background: #007bff;
+    border: none;
+    color: #fff;
+    font-size: 16px;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+.room-form button:hover {
+    background: #0056b3;
+}
+
+
+/* Page background */
+body {
+    font-family: 'Segoe UI', Tahoma, sans-serif;
+    background: #f2f4f7;
+}
+
+/* Form container */
+.form-container {
+    width: 380px;
+    margin: 80px auto;
+    background: #ffffff;
+    padding: 25px;
+    border-radius: 10px;
+    box-shadow: 0 6px 18px rgba(0, 0, 0, 0.1);
+}
+
+/* Heading */
+.form-container h2 {
+    text-align: center;
+    margin-bottom: 25px;
+    color: #333;
+}
+
+/* Inputs & select */
+.room-form input,
+.room-form select {
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 15px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-size: 14px;
+    background: #fff;
+}
+
+/* Button */
+.room-form button {
+    width: 100%;
+    padding: 12px;
+    background: #28a745; /* green for edit */
+    border: none;
+    color: #fff;
+    font-size: 16px;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+.room-form button:hover {
+    background: #1e7e34;
+}
+
+
+body {
+    font-family: 'Segoe UI', Tahoma, sans-serif;
+    background: 
+        linear-gradient(rgba(0,0,0,0.55), rgba(0,0,0,0.55)),
+        url("../images/backgroundImage.png") no-repeat center center fixed;
+    background-size: cover;
+}
+body {
+    animation: fadeBg 1.2s ease-in;
+}
+
+@keyframes fadeBg {
+    from { opacity: 0; }
+    to { opacity: 1; }
+}
+
